@@ -1,0 +1,123 @@
+:root {
+  color-scheme: dark;
+  --bg: rgba(10, 14, 22, 0.84);
+  --bg-soft: rgba(10, 14, 22, 0.65);
+  --border: rgba(255, 255, 255, 0.14);
+  --text: #f4f7fb;
+  --muted: #bcc6d8;
+  --accent: #12db84;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: #000;
+}
+
+.a-enter-vr, .a-orientation-modal {
+  display: none !important;
+}
+
+.overlay,
+.hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.overlay {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.overlay-card,
+.hud-card {
+  pointer-events: auto;
+  width: min(92vw, 420px);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.overlay-card {
+  padding: 18px;
+}
+
+.overlay-card h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.overlay-card p,
+.overlay-card li,
+.hud-card {
+  line-height: 1.45;
+}
+
+.overlay-card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.overlay-card code {
+  color: var(--text);
+}
+
+button {
+  appearance: none;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 0 160px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #031018;
+  background: var(--accent);
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.hud {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: max(12px, env(safe-area-inset-top)) 12px 12px;
+  box-sizing: border-box;
+}
+
+.hud-card {
+  width: auto;
+  padding: 10px 12px;
+  background: var(--bg-soft);
+  font-size: 0.92rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--text);
+}
+
+ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bangor Energy AR</title>
+  <meta name="description" content="Web-based handheld AR panels showing Bangor building energy usage.">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- A-Frame -->
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+  <!-- AR.js location-based AR for A-Frame -->
+  <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+  <!-- Look-at helper so panels face the camera -->
+  <script src="https://unpkg.com/aframe-look-at-component@1.0.0/dist/aframe-look-at-component.min.js"></script>
+
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="overlay" class="overlay">
+    <div class="overlay-card">
+      <h1>Bangor University energy usage</h1>
+      <p>
+        To see building energy usage, point your phone at Bangor University buildings to see energy usage.
+      </p>
+      <button id="startButton" type="button">Start</button>
+      <p id="status" class="status">Press the buttom to start start.</p>
+    </div>
+  </div>
+
+  <div id="hud" class="hud hidden">
+    <div class="hud-card">
+      <strong>Building</strong>
+      <div id="nearestStatus">Nearest:</div>
+    </div>
+  </div>
+  
+
+  <a-scene
+    id="scene"
+    embedded
+    vr-mode-ui="enabled: false"
+    renderer="antialias: true; alpha: true"
+    arjs="sourceType: webcam; videoTexture: true; debugUIEnabled: false;"
+    device-orientation-permission-ui="enabled: false"
+    loading-screen="enabled: false"
+  >
+    <a-camera id="camera" gps-camera rotation-reader></a-camera>
+    <a-entity id="panelsRoot"></a-entity>
+  </a-scene>
+</body>
+</html>

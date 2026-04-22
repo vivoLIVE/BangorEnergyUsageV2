@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "title": "Bangor building energy usage",
+    "source": "2020 DEC Data"
+  },
+  "buildings": [
+    {
+      "id": "pontio",
+      "name": "Pontio Arts Centre",
+      "lat": 53.227373,
+      "lon": -4.129888,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 1129356,
+      "gas_kwh": 940233,
+      "total_kwh": 2069589
+    },
+    {
+      "id": "sportsHall",
+      "name": "Sports Hall",
+      "lat": 53.224846,
+      "lon": -4.140829,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 18434,
+      "gas_kwh": 224294,
+      "total_kwh": 242728
+    },
+    {
+      "id": "mainArtsBuilding",
+      "name": "Main Arts",
+      "lat": 53.228751,
+      "lon": -4.129618,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 710256,
+      "gas_kwh": 2921815,
+      "total_kwh": 3632071
+    },
+    {
+      "id": "neuaddRathbone",
+      "name": "Neuadd Rathbone",
+      "lat": 53.230407,
+      "lon": -4.127721,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 134346,
+      "gas_kwh": 240568,
+      "total_kwh": 374914
+    },
+    {
+      "id": "tudno1To7 ",
+      "name": "Tudno 1 to 7",
+      "lat": 53.222306,
+      "lon": -4.128840,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 46088,
+      "gas_kwh": 267311,
+      "total_kwh": 313399
+    },
+    {
+      "id": "tudno9To14",
+      "name": "Tudno 9 to 14",
+      "lat": 53.221813,
+      "lon": -4.130046,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 108496,
+      "gas_kwh": 632593,
+      "total_kwh": 741089
+    },
+    {
+      "id": "ffriddoeddRefectory",
+      "name": "Bar Uno",
+      "lat": 53.226214,
+      "lon": -4.138411,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 216185,
+      "gas_kwh": 324912,
+      "total_kwh": 541097
+    },
+    {
+      "id": "managementCentre",
+      "name": "Management Centre",
+      "lat": 53.230439,
+      "lon": -4.130398,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 433834,
+      "gas_kwh": 1406271,
+      "total_kwh": 1840105
+    },
+    {
+      "id": "peris",
+      "name": "Peris",
+      "lat": 53.225244,
+      "lon": -4.142581,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 347005,
+      "gas_kwh": null,
+      "total_kwh": null
+    },
+    {
+      "id": "enlli",
+      "name": "Enlli",
+      "lat": 53.225069,
+      "lon": -4.1430521,
+      "elevation_offset": 2,
+      "period": "Energy Usage:",
+      "electricity_kwh": 338568,
+      "gas_kwh": null,
+      "total_kwh": null
+    }
+  ]
+}
